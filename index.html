@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="A refined collection of everyday essentials for considered living."
+  />
+  <title>ÉLAN — Objects for considered living</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="announcement">
+    Thoughtful pieces for everyday living
+  </div>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="#" aria-label="Élan home">ÉLAN</a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#shop">Shop all</a>
+        <a href="#story">Our story</a>
+        <a href="#values">Our values</a>
+        <a href="#newsletter">Journal</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-button" id="searchToggle" aria-label="Open search"
+          aria-expanded="false" aria-controls="searchBar">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="6.5"></circle>
+            <path d="m16 16 4.5 4.5"></path>
+          </svg>
+        </button>
+
+        <button class="icon-button" id="openCart" aria-label="Open shopping bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 8h14l1 12H4L5 8Z"></path>
+            <path d="M9 9V6a3 3 0 0 1 6 0v3"></path>
+          </svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <button class="icon-button menu-button" id="menuToggle"
+          aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 7h18M3 12h18M3 17h18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-bar" id="searchBar">
+      <div class="container search-inner">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Search our collection..."
+          aria-label="Search products" />
+        <button class="icon-button" id="closeSearch" aria-label="Close search">✕</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img
+        class="hero-image"
+        src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=85"
+        alt="Warm, thoughtfully furnished living room"
+      />
+      <div class="container hero-content">
+        <span class="eyebrow">The art of everyday living</span>
+        <h1>Make space for<br /><em>beautiful things.</em></h1>
+        <p>
+          Considered objects, natural textures, and timeless design.
+          Discover pieces made to feel at home.
+        </p>
+        <a class="button button-light" href="#shop">
+          Explore the collection <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <div class="benefits">
+      <div class="container benefits-inner">
+        <div class="benefit"><strong>01</strong> Timeless design</div>
+        <div class="benefit"><strong>02</strong> Thoughtfully selected</div>
+        <div class="benefit"><strong>03</strong> Made for everyday</div>
+      </div>
+    </div>
+
+    <section class="section" id="shop">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <span class="eyebrow">The collection</span>
+            <h2 class="section-title">Objects to live with.</h2>
+          </div>
+          <p class="section-copy">
+            A collection of beautiful essentials, selected to bring a little
+            more meaning to your everyday.
+          </p>
+        </div>
+
+        <div class="filters" id="filters" aria-label="Product categories">
+          <button class="filter active" data-category="All" aria-pressed="true">All pieces</button>
+          <button class="filter" data-category="Living" aria-pressed="false">Living</button>
+          <button class="filter" data-category="Lighting" aria-pressed="false">Lighting</button>
+          <button class="filter" data-category="Decor" aria-pressed="false">Decor</button>
+          <button class="filter" data-category="Furniture" aria-pressed="false">Furniture</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-image">
+        <img
+          src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=85"
+          alt="A calm interior with natural materials"
+          loading="lazy"
+        />
+      </div>
+      <div class="story-content reveal">
+        <span class="eyebrow">A slower kind of living</span>
+        <h2>Good design feels like <em>coming home.</em></h2>
+        <p>
+          We believe the things we surround ourselves with should be useful,
+          beautiful, and made to last. Élan is a celebration of considered
+          spaces and the small rituals that make them yours.
+        </p>
+        <a href="#values" class="button">
+          Discover our philosophy <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="values">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <span class="eyebrow">What matters to us</span>
+            <h2 class="section-title">Less, but better.</h2>
+          </div>
+        </div>
+
+        <div class="values">
+          <article class="value reveal">
+            <span class="value-number">01.</span>
+            <h3>Considered design</h3>
+            <p>We look for pieces with purpose, character, and a timeless point of view.</p>
+          </article>
+          <article class="value reveal">
+            <span class="value-number">02.</span>
+            <h3>Everyday beauty</h3>
+            <p>From a quiet morning coffee to a welcoming room, the details make a difference.</p>
+          </article>
+          <article class="value reveal">
+            <span class="value-number">03.</span>
+            <h3>Made to be loved</h3>
+            <p>Our collection is inspired by objects you will want to keep close for years.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+      <span class="eyebrow">A note from us</span>
+      <h2>Good things, occasionally.</h2>
+      <p>Design inspiration, new arrivals, and thoughtful stories for your inbox.</p>
+
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" id="email" placeholder="Your email address"
+          aria-label="Email address" required />
+        <button type="submit">SIGN UP ↗</button>
+      </form>
+      <p class="form-message" id="formMessage" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="#">ÉLAN</a>
+          <p>Objects for considered living.<br />A little beauty, every day.</p>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <div class="footer-links">
+            <a href="#shop">Shop all</a>
+            <a href="#story">Our story</a>
+            <a href="#values">Our values</a>
+          </div>
+        </div>
+
+        <div>
+          <h3>Connect</h3>
+          <div class="footer-links">
+            <a href="#newsletter">Newsletter</a>
+            <a href="mailto:hello@example.com">Email us</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © <span id="year"></span> ÉLAN. Portfolio concept store.
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag"
+    aria-hidden="true" inert>
+    <div class="cart-header">
+      <h2>Your bag</h2>
+      <button class="icon-button" id="closeCart" aria-label="Close shopping bag">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+      <div class="subtotal">
+        <span>Subtotal</span>
+        <span id="subtotal">$0.00</span>
+      </div>
+      <p>Shipping and taxes are not calculated in this demo.</p>
+      <button class="button" id="checkoutButton">Continue to checkout →</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  
+</body>
+<script src="script.js"></script>
+</html>
