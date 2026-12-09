@@ -70,7 +70,7 @@
         description: "Beautifully practical",
         price: 64,
         badge: "New",
-        image: "https://images.unsplash.com/photo-1594224457860-9a836bb44721?auto=format&fit=crop&w=800&q=80"
+        image: "https://m.media-amazon.com/images/I/5127spw5tbL._SY300_SX300_QL70_FMwebp_.jpg"
       }
     ];
 
@@ -113,7 +113,7 @@
       try {
         localStorage.setItem("elan-cart", JSON.stringify(cart));
       } catch {
-        // The cart still works for the current session if storage is unavailable.
+        
       }
     }
 
